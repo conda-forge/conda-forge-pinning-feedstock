@@ -902,7 +902,7 @@ magma:
 metis:
   - 5.1.0
 mimalloc:
-  - 3.7.0
+  - 3.7.1
 mkl:
   - '2026'  # [not osx]
   - '2023'  # [osx]
