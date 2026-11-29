@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for pythia8 8.318
+  kind: version
+  migration_number: 1
+migrator_ts: 1795955298.0375261
+pythia8:
+- '8.318'
