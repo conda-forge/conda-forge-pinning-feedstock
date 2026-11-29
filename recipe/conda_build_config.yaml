@@ -1238,7 +1238,7 @@ vtk:
 vtk_base:
   - 9.7.0
 vulkanscenegraph:
-  - 1.1.16
+  - 1.1.18
 wcslib:
   - '8'
 wxwidgets:
