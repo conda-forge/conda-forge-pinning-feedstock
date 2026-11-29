@@ -1234,9 +1234,9 @@ vmc:
 volk:
   - '3.3'
 vtk:
-  - 9.7.0
+  - 9.7.2
 vtk_base:
-  - 9.7.0
+  - 9.7.2
 vulkanscenegraph:
   - 1.1.18
 wcslib:
