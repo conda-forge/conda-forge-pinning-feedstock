@@ -1,0 +1,10 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for pytorch 2.15
+  kind: version
+  migration_number: 1
+libtorch:
+- '2.15'
+migrator_ts: 1795915071.9096391
+pytorch:
+- '2.15'
