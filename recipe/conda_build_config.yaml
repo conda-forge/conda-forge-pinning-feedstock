@@ -1099,9 +1099,9 @@ qhull:
 qpdf:
   - '12'
 qt:
-  - '5.15"
+  - '5.15'
 qt_main:
-  - '5.15"
+  - '5.15'
 qt6_main:
   - '6.11'
 qtkeychain:
