@@ -432,6 +432,8 @@ gst_plugins_base:
   - '1.26'
 gdal:
   - '3.13'
+libgbm:
+  - '1.1'
 libgdal:
   - '3.13'
 libgdal_core:
