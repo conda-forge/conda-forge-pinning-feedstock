@@ -3,6 +3,7 @@ awscli
 brotli-python
 cargo-auditable
 cargo-bundle-licenses
+ccache
 clang
 clangxx
 cmake
@@ -25,6 +26,7 @@ llama-cpp-python
 llama.cpp
 lxml
 mamba
+matplotlib
 maturin
 micromamba
 mold
