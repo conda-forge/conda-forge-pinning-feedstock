@@ -324,7 +324,7 @@ clhep:
   - 2.4.7.1
   - 2.4.7.2
 cmocka:
-  - 2.0.1
+  - 2.0.4
 coin_or_cbc:
   - 2.10
 coincbc:
