@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for cmocka 2.0.4
+  kind: version
+  migration_number: 1
+cmocka:
+- 2.0.4
+migrator_ts: 1796269470.4658582
