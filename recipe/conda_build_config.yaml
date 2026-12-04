@@ -381,7 +381,7 @@ eigen_abi_devel:
 editline:
   - '2'
 elfutils:
-  - '0.194'
+  - '0.196'
 emela:
   - '1.0'
 exiv2:
