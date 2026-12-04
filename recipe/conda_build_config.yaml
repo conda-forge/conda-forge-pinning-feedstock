@@ -784,7 +784,7 @@ librdkit:
 librealsense:
   - 2.59.2
 librerun_sdk:
-  - 0.43.2
+  - 0.44.0
 librsvg:
   - 2
 libsecret:
