@@ -1,8 +1,0 @@
-__migrator:
-  build_number: 1
-  commit_message: Rebuild for shaderc 2026.5
-  kind: version
-  migration_number: 1
-migrator_ts: 1796367644.1342568
-shaderc:
-- '2026.5'
