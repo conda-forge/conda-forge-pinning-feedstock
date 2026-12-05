@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for poppler 26.12
+  kind: version
+  migration_number: 1
+migrator_ts: 1796490575.0561094
+poppler:
+- '26.12'
