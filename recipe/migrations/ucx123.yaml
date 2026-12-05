@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for ucx 1.23
+  kind: version
+  migration_number: 1
+migrator_ts: 1796433978.129824
+ucx:
+- '1.23'
