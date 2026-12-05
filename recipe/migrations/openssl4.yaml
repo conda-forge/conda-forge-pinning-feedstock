@@ -1,5 +1,5 @@
 __migrator:
-  build_number: 1
+  build_number: 0
   commit_message: Rebuild for openssl 4
   kind: version
   migration_number: 1
