@@ -31,6 +31,8 @@ __migrator:
         - maturin
         # abi3 build that got built manually
         - pynacl
+        # python is build-only dep
+        - microarch-level
         # https://github.com/conda-forge/conda-forge-bot/issues/7237
         - brotli
     exclude_pinned_pkgs: false
