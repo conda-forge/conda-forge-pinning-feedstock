@@ -746,9 +746,9 @@ libopentelemetry_cpp:
 libosqp:
   - 1.0.0
 libopenvino:
-  - 2026.4.1
+  - 2026.5.0
 libopenvino_dev:
-  - 2026.4.1
+  - 2026.5.0
 libparu:
   - '1'
 libpcap:
