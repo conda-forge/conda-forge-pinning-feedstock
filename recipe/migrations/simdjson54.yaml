@@ -1,8 +1,0 @@
-__migrator:
-  build_number: 1
-  commit_message: Rebuild for simdjson 5.4
-  kind: version
-  migration_number: 1
-migrator_ts: 1796355723.035026
-simdjson:
-- '5.4'
