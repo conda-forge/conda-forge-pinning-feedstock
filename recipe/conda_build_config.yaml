@@ -842,7 +842,7 @@ libultrahdr:
 libumfpack:
   - '6'
 libunistring:
-  - '0.9'
+  - '1'
 libunwind:
   - '1.8'
 libutf8proc:
