@@ -35,6 +35,8 @@ __migrator:
         - microarch-level
         # https://github.com/conda-forge/conda-forge-bot/issues/7237
         - brotli
+        # https://github.com/conda-forge/conda-forge-bot/issues/7339
+        - scipy
     exclude_pinned_pkgs: false
     # if feedstock already has 3.14t migrator this is redundant, but harmless
     additional_zip_keys:
