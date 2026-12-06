@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for libunistring 1
+  kind: version
+  migration_number: 1
+libunistring:
+- '1'
+migrator_ts: 1796554984.0071325
