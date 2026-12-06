@@ -610,7 +610,7 @@ libeantic:
 libedit:
   - '3.1'
 libevent:
-  - 2.1.12
+  - 2.1.13
 libexactreal:
   - '4'
 libffi:
