@@ -1225,6 +1225,8 @@ unibilium:
   - 2.1.4
 urdfdom:
   - '5.1'
+uriparser:
+  - '0.9'
 vc:                    # [win]
   - 14                 # [win]
 vgm:
