@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for libyarp 4.0.2
+  kind: version
+  migration_number: 1
+libyarp:
+- 4.0.2
+migrator_ts: 1796150335.6906598
