@@ -403,7 +403,7 @@ fftw:
 flann:
   - 1.9.2
 flatbuffers:
-  - 25.9.23
+  - 25.12.19
 fmt:
   - '12.1'
 fontconfig:
