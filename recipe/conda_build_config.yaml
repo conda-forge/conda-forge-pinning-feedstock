@@ -1041,7 +1041,7 @@ pixman:
 poco:
   - 1.15.4
 poppler:
-  - '26.11'
+  - '26.12'
 portaudio:
   - '19.7'
 postgresql:
