@@ -1164,7 +1164,7 @@ shaderc:
 sherpa:
   - '3.0'
 simdjson:
-  - '5.3'
+  - '5.4'
 singular:
   - 4.4.1
 siscone:
