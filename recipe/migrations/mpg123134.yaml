@@ -1,8 +1,0 @@
-__migrator:
-  build_number: 1
-  commit_message: Rebuild for mpg123 1.34
-  kind: version
-  migration_number: 1
-migrator_ts: 1796399326.563335
-mpg123:
-- '1.34'
