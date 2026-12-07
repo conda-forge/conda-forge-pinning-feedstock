@@ -9,6 +9,8 @@ __migrator:
     - cmake
     - curl
     - llvmdev
+    # https://github.com/conda-forge/conda-forge-bot/issues/7339
+    - gdal
 migrator_ts: 1795498666.105089
 zstd:
 - '1.6'
