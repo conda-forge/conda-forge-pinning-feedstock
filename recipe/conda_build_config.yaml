@@ -256,7 +256,7 @@ assimp:
 attr:
   - 2.5
 aws_c_auth:
-  - '1.0'
+  - "1.1"
 aws_c_cal:
   - '1.0'
 aws_c_common:
@@ -266,11 +266,11 @@ aws_c_compression:
 aws_c_event_stream:
   - '1.0'
 aws_c_http:
-  - "1.2"
+  - "1.3"
 aws_c_io:
   - 1.1
 aws_c_mqtt:
-  - '1.0'
+  - "1.1"
 aws_c_s3:
   - "1.5"
 aws_c_sdkutils:
@@ -1148,7 +1148,7 @@ s2geography:
 s2geometry:
   - '0.14'
 s2n:
-  - 1.7.14
+  - 1.7.15
 sdl2:
   - '2'
 sdl2_image:
