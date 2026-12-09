@@ -588,6 +588,8 @@ libcholmod:
   - '5'
 libcolamd:
   - '3'
+libcups:
+  - '2'
 libcurl:
   - 8
 # match with cudnn
