@@ -588,13 +588,13 @@ libcholmod:
   - '5'
 libcolamd:
   - '3'
+libcups:
+  - '2'
 libcurl:
   - 8
 # match with cudnn
 libcudnn_dev:
   - '9'
-libcups:
-  - '2'
 libcrc32c:
   - 1.1
 libcxsparse:
