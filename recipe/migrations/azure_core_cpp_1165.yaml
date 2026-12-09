@@ -1,0 +1,11 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for azure_core_cpp 1.16.5 and latest storage packages
+  kind: version
+  migration_number: 1
+  exclude_pinned_pkgs: false
+azure_core_cpp:
+- 1.16.5
+azure_storage_blobs_cpp:
+- 12.19.1
+migrator_ts: 1796816439
