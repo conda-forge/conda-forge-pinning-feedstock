@@ -23,6 +23,16 @@ repos:
     - id: ruff-format
       files: recipe/test_.*\.py
 
+- repo: local
+  hooks:
+    - id: check-conda-build-config
+      name: check conda_build_config.yaml
+      language: python
+      additional_dependencies: [pytest, pyyaml]
+      entry: pytest -q recipe/test_conda_build_config.py
+      files: recipe/(conda_build_config\.yaml|test_conda_build_config\.py)$
+      pass_filenames: false
+
 ci:
     autofix_commit_msg: |
         [pre-commit.ci] auto fixes from pre-commit.com hooks
