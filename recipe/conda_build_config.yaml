@@ -593,6 +593,8 @@ libcurl:
 # match with cudnn
 libcudnn_dev:
   - '9'
+libcups:
+  - '2'
 libcrc32c:
   - 1.1
 libcxsparse:
