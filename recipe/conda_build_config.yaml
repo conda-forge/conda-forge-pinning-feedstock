@@ -300,7 +300,7 @@ brotli:
 bullet_cpp:
   - 3.25
 bxdecay0:
-  - 1.2.1
+  - 1.2.2
 bzip2:
   - 1
 c_ares:
