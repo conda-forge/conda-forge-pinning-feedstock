@@ -1228,7 +1228,7 @@ tiledb:
 ucc:
   - 1
 ucx:
-  - '1.22'
+  - '1.23'
 uhd:
   - 4.11.0
 unibilium:
