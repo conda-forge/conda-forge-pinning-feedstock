@@ -1,6 +1,7 @@
 7zip
 addlicense
 age
+apache-tvm-ffi
 aws-vault
 awscli
 backports.zstd
@@ -57,6 +58,7 @@ msgvault
 nomad
 nsis
 ntfy
+nvidia-cutlass-dsl
 nvmath-python
 octo-sts
 pixi
