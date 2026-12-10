@@ -37,6 +37,7 @@ opencv
 patch
 pip
 pixi
+pygobject
 python
 rattler-build
 roboplan
