@@ -16,13 +16,26 @@ __migrator:
   operation: key_add
   check_solvable: false
   primary_key: cuda_compiler_version
+  # ordering is needed so a follow-up migrator (e.g. CUDA 13.5 on WoA) sorts after 13.4
+  # rather than being appended arbitrarily; 13.4 is the first CUDA with WoA support.
+  ordering:
+    cuda_compiler_version:
+      - 11.8
+      - 12.4
+      - 12.6
+      - 12.8
+      - 13.0
+      - None
+      - 12.9
+      - 13.4
+      - 13.5
   include_build: true
   platform_allowlist:
     - win-arm64            # only feedstocks already building win-arm64
-  exclude_pinned_pkgs: false
   commit_message: "Rebuild for CUDA 13.4 on Windows on ARM"
 
-cuda_compiler:                 # [win and arm64]
-  - cuda-nvcc                  # [win and arm64]
 cuda_compiler_version:         # [win and arm64 and os.environ.get("CF_CUDA_ENABLED", "False") == "True"]
+  - 13.4                       # [win and arm64 and os.environ.get("CF_CUDA_ENABLED", "False") == "True"]
+
+cuda_compiler_version_min:     # [win and arm64 and os.environ.get("CF_CUDA_ENABLED", "False") == "True"]
   - 13.4                       # [win and arm64 and os.environ.get("CF_CUDA_ENABLED", "False") == "True"]
