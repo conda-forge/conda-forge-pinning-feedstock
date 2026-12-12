@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for re2 2026
+  kind: version
+  migration_number: 1
+migrator_ts: 1796776720.1770756
+re2:
+- '2026'
