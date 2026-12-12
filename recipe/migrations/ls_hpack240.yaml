@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for ls_hpack 2.4.0
+  kind: version
+  migration_number: 1
+ls_hpack:
+- 2.4.0
+migrator_ts: 1796570764.3010058
