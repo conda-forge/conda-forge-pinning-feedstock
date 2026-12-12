@@ -61,6 +61,7 @@ ntfy
 nvidia-cutlass-dsl
 nvmath-python
 octo-sts
+openpyxl
 pixi
 pixi-diff
 pixi-inject
