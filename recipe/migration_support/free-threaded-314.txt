@@ -185,6 +185,7 @@ h2mm-c
 h3-py
 h5py
 healpix-geo
+heyoka.py
 hf-xet
 hidapi
 higra
