@@ -19,6 +19,7 @@ ffmpeg
 git
 graphviz
 jinja2
+lerobot
 libjpeg-turbo
 libpng
 libwebp
