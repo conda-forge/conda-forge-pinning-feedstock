@@ -593,7 +593,7 @@ libcholmod:
 libcolamd:
   - '3'
 libcups:
-  - '2'
+  - '2.4'
 libcurl:
   - 8
 # match with cudnn
