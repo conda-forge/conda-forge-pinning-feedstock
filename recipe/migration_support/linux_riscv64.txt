@@ -19,6 +19,7 @@ ffmpeg
 git
 graphviz
 jinja2
+lerobot
 libjpeg-turbo
 libpng
 libwebp
@@ -48,5 +49,6 @@ sed
 su-exec
 tini
 twine
+ultralytics
 vhs
 vllm
