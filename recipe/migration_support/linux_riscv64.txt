@@ -49,5 +49,6 @@ sed
 su-exec
 tini
 twine
+ultralytics
 vhs
 vllm
