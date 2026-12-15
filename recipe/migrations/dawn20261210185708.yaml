@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for dawn 20261210.185708
+  kind: version
+  migration_number: 1
+dawn:
+- '20261210.185708'
+migrator_ts: 1797314781.5452282
