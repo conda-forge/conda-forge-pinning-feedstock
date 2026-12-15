@@ -1084,6 +1084,10 @@ python_min:
   # bump to next minor version when we drop python versions
   - '3.11'             # [not ((win and arm64) or riscv64)]
   - '3.14'             # [(win and arm64) or riscv64]
+python_check_max:
+  # a current widely-supported python for `noarch: python` testing
+  # bump to next version when most important packages have migrated
+  - '3.15'
 is_freethreading:
   - false
 is_python_min:
