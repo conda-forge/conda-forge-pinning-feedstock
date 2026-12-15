@@ -900,7 +900,7 @@ lol_html:
 looptools:
   - '2.16'
 ls_hpack:
-  - 2.3.5
+  - 2.4.0
 lwtnn:
   - '2.14'
 lz4_c:
