@@ -1086,8 +1086,8 @@ python_min:
   - '3.14'             # [(win and arm64) or riscv64]
 python_check_max:
   # a current widely-supported python for `noarch: python` testing
-  # bump to next version when most important packages have migrated
-  - '3.15'
+  # bump to next version when the migrator is merged
+  - '3.14'
 is_freethreading:
   - false
 is_python_min:
