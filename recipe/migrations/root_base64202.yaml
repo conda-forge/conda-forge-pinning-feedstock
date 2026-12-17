@@ -1,0 +1,17 @@
+__migrator:
+  build_number: 1
+  kind: version
+  migration_number: 1
+migrator_ts: 1797519977.4511664
+root_base:
+  - 6.38.6
+  - 6.38.6
+  - 6.40.6
+  - 6.40.6
+  - 6.42.2
+root_cxx_standard:
+  - 20
+  - 23
+  - 20
+  - 23
+  - 23
