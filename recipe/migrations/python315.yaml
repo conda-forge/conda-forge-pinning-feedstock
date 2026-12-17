@@ -49,3 +49,5 @@ python:
 # additional entries to add for zip_keys
 is_python_min:
 - false
+python_check_max:
+- '3.15'

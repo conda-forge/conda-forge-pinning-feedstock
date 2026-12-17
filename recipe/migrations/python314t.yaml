@@ -58,3 +58,5 @@ is_python_min:
 - false
 is_abi3:
 - false
+python_check_max:
+- '3.14'
