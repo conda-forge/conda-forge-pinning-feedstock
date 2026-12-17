@@ -39,6 +39,8 @@ __migrator:
         - minijinja
         # has always been abi3
         - ast-serialize
+    additional_zip_keys:
+        - python_check_max
     exclude_pinned_pkgs: false
     ignored_deps_per_node:
         matplotlib:

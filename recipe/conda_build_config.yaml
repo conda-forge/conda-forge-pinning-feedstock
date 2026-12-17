@@ -209,7 +209,6 @@ zip_keys:
   -
     - python
     - is_python_min
-    - python_check_max
   -
     - libarrow
     - libarrow_all
@@ -1085,15 +1084,11 @@ python_min:
   # bump to next minor version when we drop python versions
   - '3.11'             # [not ((win and arm64) or riscv64)]
   - '3.14'             # [(win and arm64) or riscv64]
-ython_check_max:
+python_check_max:
   # a current widely-supported python for `noarch: python` testing
   # bump to next minor version when we merge the annual
   # python migration.
   # in python migration files, set to the new version of python
-  # part of a zip keys: python, is_python_min, python_check_max
-  - '3.14'             # [not ((win and arm64) or riscv64)]
-  - '3.14'             # [not ((win and arm64) or riscv64)]
-  - '3.14'             # [not ((win and arm64) or riscv64)]
   - '3.14'
 is_freethreading:
   - false

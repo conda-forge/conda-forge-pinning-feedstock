@@ -31,6 +31,7 @@ __migrator:
     exclude_pinned_pkgs: false
     # if feedstock already has 3.13t migrator this is redundant, but harmless
     additional_zip_keys:
+        - python_check_max
         - is_freethreading
         - is_abi3
     wait_for_migrators:
