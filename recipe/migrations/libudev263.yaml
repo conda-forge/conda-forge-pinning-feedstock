@@ -3,6 +3,8 @@ __migrator:
   commit_message: Rebuild for libudev 263
   kind: version
   migration_number: 1
+libsystemd:
+- '263'
 libudev:
 - '263'
 migrator_ts: 1797583044.0271814

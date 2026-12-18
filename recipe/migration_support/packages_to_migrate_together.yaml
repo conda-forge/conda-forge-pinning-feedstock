@@ -92,6 +92,10 @@ libthrift:
   - libthrift
   - thrift_cpp
 
+libudev:
+  - libudev
+  - libsystemd
+
 libvigra:
   - libvigra
   - vigra
