@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for libsystemd 263
+  kind: version
+  migration_number: 1
+libsystemd:
+- '263'
+migrator_ts: 1797583011.1528213
