@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for libudev 263
+  kind: version
+  migration_number: 1
+libudev:
+- '263'
+migrator_ts: 1797583044.0271814
