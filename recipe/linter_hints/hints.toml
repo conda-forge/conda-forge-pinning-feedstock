@@ -100,6 +100,9 @@ For XZ's command line utilities (like `xz` and `unxz`), use the `xz-tools`packag
 For the xz-enabled GNU tools (like `grep`), use `xz-gpl-tools`. \
 Note: Command line utilities should go in `requirements/build`."""
 
+torch-geometric = "Duplicate of pytorch_geometric. Use that one instead"
+torch-scatter = "Duplicate of pytorch_scatter. Use that one instead"
+
 xorg_xcb_proto = """\
     The use of `xorg-xcb-proto` is deprecated. \
     Please use `xcb-proto` instead."""
