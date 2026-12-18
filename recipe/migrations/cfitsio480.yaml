@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for cfitsio 4.8.0
+  kind: version
+  migration_number: 1
+cfitsio:
+- 4.8.0
+migrator_ts: 1797583133.6182125
