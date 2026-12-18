@@ -1071,7 +1071,7 @@ pulseaudio_daemon:
 pybind11_abi:
   - 11
 pythia8:
-  - '8.312'
+  - '8.318'
 python:
   # conda-forge supports only 3.14+ for win-arm64 and linux-riscv64
   # part of a zip_keys: python, is_python_min, python_check_max
