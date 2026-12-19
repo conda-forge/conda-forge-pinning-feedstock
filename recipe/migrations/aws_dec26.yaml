@@ -1,0 +1,14 @@
+migrator_ts: 2026-12-16T16:04:08+00:00
+__migrator:
+  kind: version
+  migration_number: 1
+  bump_number: 1
+  commit_message: Update aws-* (late December 2026)
+  automerge: true
+  exclude_pinned_pkgs: false
+aws_c_auth:
+  - "1.2"
+aws_crt_cpp:
+  - 0.44.7
+s2n:
+  - 1.7.16
