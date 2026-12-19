@@ -314,7 +314,7 @@ cairo:
 calchep:
   - '3.8'
 capnproto:
-  - 1.5.0
+  - 1.6.1
 casadi:
   - 3.7
 ccr:
