@@ -106,6 +106,7 @@ echo Building recipe
 #   - --clobber-file vs. none
 #   - none vs. --target-platform
 #   - --extra-meta a=b c=d vs. --extra-meta a=b --extra-meta c=d
+#   - channel_priority picked up via cf-ci-setup vs. --channel-priority
 
 CONDA_SUBDIR="${BUILD_PLATFORM}" conda-build \
     "${RECIPE_ROOT}" \
