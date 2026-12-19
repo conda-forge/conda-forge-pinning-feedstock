@@ -389,7 +389,7 @@ elfutils:
 emela:
   - '1.0'
 evtgen:
-  - '2.2'
+  - '3.1'
 exiv2:
   - '0.28'
 expat:
