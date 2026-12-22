@@ -419,7 +419,7 @@ freetype:
 gaudi:
   - '41.0'
 gct:
-  - 6.2.1705709074
+  - 6.2.1794334659
 gf2x:
   - '1.3'
 gdk_pixbuf:
@@ -431,7 +431,7 @@ gnutls:
 gsl:
   - 2.7
 gsoap:
-  - 2.8.123
+  - 2.8.148
 gstreamer:
   - '1.26'
 gst_plugins_base:
@@ -1202,7 +1202,7 @@ spirv_tools:
 sqlite:
   - 3
 srm_ifce:
-  - 1.24.6
+  - 1.24.8
 starlink_ast:
   - 9.6.0
 suitesparse:
