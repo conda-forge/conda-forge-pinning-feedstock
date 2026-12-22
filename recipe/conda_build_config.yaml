@@ -1135,7 +1135,7 @@ readline:
 rivet:
   - '4.1'
 rocksdb:
-  - '11.13'
+  - '11.14'
 root_base:
   - 6.36.14
   - 6.38.6
