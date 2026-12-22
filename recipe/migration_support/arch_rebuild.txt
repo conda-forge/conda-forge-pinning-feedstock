@@ -356,6 +356,7 @@ implicit
 indicators
 inetutils
 integratorxx
+iperf
 ipopt
 ipykernel
 ipython
