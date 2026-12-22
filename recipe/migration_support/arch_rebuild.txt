@@ -1189,6 +1189,7 @@ resdk
 resvg
 rhumba
 rich
+ripser
 rise
 rivet
 rjieba
