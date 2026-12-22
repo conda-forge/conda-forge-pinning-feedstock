@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for vmc 2.3
+  kind: version
+  migration_number: 1
+migrator_ts: 1797951622.9460804
+vmc:
+- '2.3'
