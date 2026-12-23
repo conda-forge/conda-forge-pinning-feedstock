@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for fastjet_cxx 3.6
+  kind: version
+  migration_number: 1
+fastjet_cxx:
+- '3.6'
+migrator_ts: 1798053444.2985768
