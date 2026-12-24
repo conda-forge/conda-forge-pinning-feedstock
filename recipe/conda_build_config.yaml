@@ -399,7 +399,7 @@ fastbdt:
 fastjet_contrib:
   - '1'
 fastjet_cxx:
-  - '3.5'
+  - '3.6'
 feynhiggs:
   - '2.19'
 ffmpeg:
