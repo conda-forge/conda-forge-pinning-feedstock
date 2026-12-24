@@ -1,8 +1,0 @@
-__migrator:
-  build_number: 1
-  commit_message: Rebuild for msgpack_cxx 9
-  kind: version
-  migration_number: 1
-migrator_ts: 1797912089.7725523
-msgpack_cxx:
-- '9'
