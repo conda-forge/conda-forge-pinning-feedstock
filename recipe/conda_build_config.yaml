@@ -936,7 +936,7 @@ mppp:
 msgpack_c:
   - 6
 msgpack_cxx:
-  - '7'
+  - '9'
 mumps_mpi:
   - 5.8.2
 mumps_seq:
