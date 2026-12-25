@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for tauloa 1.1.10
+  kind: version
+  migration_number: 1
+migrator_ts: 1796893012.4730184
+tauloa:
+- 1.1.10
