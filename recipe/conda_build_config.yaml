@@ -862,7 +862,7 @@ libvigra:
 libvips:
   - 8
 libvpl:
-  - '2.16'
+  - '2.18'
 libvpx:
   - '1.17'
 libwebp:
