@@ -379,7 +379,7 @@ delphes:
 double_down:
   - '1.1'
 eclib:
-  - '20261021'
+  - '20261210'
 eigen_abi_devel:
   - '5.0.1'
 editline:
