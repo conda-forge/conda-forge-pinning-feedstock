@@ -139,6 +139,10 @@ target_gobin:
 rust_compiler:
   - rust
 
+# GHC Compiler Options
+ghc_compiler_version:
+  - 9.10.3
+
 # OCaml Compiler Options
 ocaml_compiler:
   - ocaml
