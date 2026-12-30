@@ -517,7 +517,7 @@ ipopt:
 isl:
   - '0.26'
 jasper:
-  - 4
+  - 4.2
 jpeg:
   - 9
 lcms2:
