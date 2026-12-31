@@ -250,6 +250,7 @@ cram
 crc32c
 crest
 crick
+cripser
 cross-python
 cryptlib
 cryptography
