@@ -48,6 +48,7 @@ sdl
 sed
 su-exec
 tini
+tt-metalium
 twine
 ultralytics
 vhs
