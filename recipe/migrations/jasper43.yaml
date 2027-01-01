@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for jasper 4.3
+  kind: version
+  migration_number: 1
+jasper:
+- '4.3'
+migrator_ts: 1798574933.699074
