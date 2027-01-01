@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for wxwidgets 3.4.0
+  kind: version
+  migration_number: 1
+migrator_ts: 1797204303.156087
+wxwidgets:
+- 3.4.0
