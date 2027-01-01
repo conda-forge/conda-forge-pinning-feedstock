@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for gsoap 2.8.149
+  kind: version
+  migration_number: 1
+gsoap:
+- 2.8.149
+migrator_ts: 1797951455.7951033
