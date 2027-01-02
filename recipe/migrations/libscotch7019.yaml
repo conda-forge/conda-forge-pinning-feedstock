@@ -1,0 +1,14 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for libscotch 7.0.19
+  kind: version
+  migration_number: 1
+libptscotch:
+- 7.0.19
+libscotch:
+- 7.0.19
+migrator_ts: 1798724104.2713146
+ptscotch:
+- 7.0.19
+scotch:
+- 7.0.19
